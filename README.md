@@ -2,7 +2,7 @@
 
 ### Investigating fatigue-related aviation safety reports with statistics and natural language processing
 
-**Springboard Data Science Career Track · Capstone Three · Brittany Barrion**
+**Springboard · Brittany Barrion**
 
 Fatigue-related reports to NASA's Aviation Safety Reporting System (ASRS) fall into **eight recurring themes**. Which theme a report tells depends most on **who wrote it** and **what phase of flight** it happened in. This project analyzes **2,191 fatigue-related reports (2009–2025)** by combining the coded report fields with topic modeling of the reporters' own narratives.
 
