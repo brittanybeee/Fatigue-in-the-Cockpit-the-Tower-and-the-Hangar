@@ -64,8 +64,8 @@ ASRS's coded fields say *that* fatigue was present. The free-text narratives say
 ## Repository structure
 
 ```
-├── Capstone_Final_Report.pdf
-├── Capstone_Model_Metrics.txt
+├── Final_Report.pdf
+├── Model_Metrics.txt
 ├── README.md
 ├── notebooks/            01–04 Jupyter notebooks (run in order)
 ├── data/
