@@ -1,4 +1,4 @@
-CAPSTONE THREE: MODEL METRICS
+MODEL METRICS
 Investigating Fatigue-Related Aviation Safety Reports Through Statistical Analysis and NLP
 Author: Brittany Barrion| Springboard Data Science Career Track
 
